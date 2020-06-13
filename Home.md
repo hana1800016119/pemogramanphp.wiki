@@ -27,3 +27,18 @@ Sehingga akan memunculkan output seperti ini :
 2. Kemudian membuat kode PHP untuk menangani input dari form di atas : 
 
 ![Screenshot_3 output 2](https://user-images.githubusercontent.com/62321033/84569117-43b3e800-adae-11ea-8f20-f168c7c9f8a9.png)
+
+Program PHP diletakkan di D:\xampp\htdocs yang merupakan lokasi default untuk meletakkan halaman web dan aplikasi web di XAMPP. Pastikan XAMPP kita telah aktif.  Buatlah folder baru dengan nama file yang telah kita buat. Setelah program diletakkan di folder tersebut, kemudian jalankan web browser. Tuliskan alamat http://localhost/_foldertempatpenyimpanan_/_namafileyangdibuat.php_
+
+![htdocs](https://user-images.githubusercontent.com/62321033/84569263-60045480-adaf-11ea-9192-28e8a4597a91.png)
+
+Sehingga akan menampilkan hasil output seperti ini : 
+
+**Latihan 1**
+![locallhost1](https://user-images.githubusercontent.com/62321033/84569350-02bcd300-adb0-11ea-93d2-69602c96dd50.png)
+![output1](https://user-images.githubusercontent.com/62321033/84569355-10725880-adb0-11ea-9a64-47b07f5b1626.png)
+
+**Latihan 2**
+![locallhost2](https://user-images.githubusercontent.com/62321033/84569368-339d0800-adb0-11ea-9309-34fd40184a57.png)
+![output2](https://user-images.githubusercontent.com/62321033/84569374-3c8dd980-adb0-11ea-82e6-4b8afd6f99e9.png)
+
